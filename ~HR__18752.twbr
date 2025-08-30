@@ -1,0 +1,1695 @@
+<?xml version='1.0' encoding='utf-8' ?>
+
+<!-- build 20252.25.0514.2217                               -->
+<workbook original-version='18.1' source-build='2025.2.0 (20252.25.0514.2217)' source-platform='win' version='18.1' xmlns:user='http://www.tableausoftware.com/xml/user'>
+  <document-format-change-manifest>
+    <AnimationOnByDefault />
+    <IntuitiveSorting />
+    <IntuitiveSorting_SP2 />
+    <Layers />
+    <MapboxVectorStylesAndLayers />
+    <MarkAnimation />
+    <ObjectModelEncapsulateLegacy />
+    <ObjectModelExtractV2 />
+    <ObjectModelTableType />
+    <SchemaViewerObjectModel />
+    <SheetIdentifierTracking />
+    <SortTagCleanup />
+    <_.fcp.VConnDownstreamExtractsWithWarnings.true...VConnDownstreamExtractsWithWarnings />
+    <WindowsPersistSimpleIdentifiers />
+  </document-format-change-manifest>
+  <preferences>
+    <preference name='ui.encoding.shelf.height' value='24' />
+    <preference name='ui.shelf.height' value='26' />
+  </preferences>
+  <style>
+    <style-rule element='all'>
+      <format attr='font-family' value='Trebuchet MS' />
+      <format attr='color' value='#777777' />
+    </style-rule>
+  </style>
+  <datasources>
+    <datasource caption='dataset' inline='true' name='federated.14b5g9n1vuhknz1e4txem1ik3h1q' version='18.1'>
+      <connection class='federated'>
+        <named-connections>
+          <named-connection caption='dataset' name='textscan.0jbzsfv1208ay41ad9muv051qe44'>
+            <connection class='textscan' directory='D:/Data Analysis/projects/HR' filename='dataset.csv' password='' server='' />
+          </named-connection>
+        </named-connections>
+        <relation connection='textscan.0jbzsfv1208ay41ad9muv051qe44' name='dataset.csv' table='[dataset#csv]' type='table'>
+          <columns character-set='UTF-8' header='yes' locale='en_US' separator=';'>
+            <column datatype='string' name='Employee_ID' ordinal='0' />
+            <column datatype='string' name='First Name' ordinal='1' />
+            <column datatype='string' name='Last Name' ordinal='2' />
+            <column datatype='string' name='Gender' ordinal='3' />
+            <column datatype='string' name='State' ordinal='4' />
+            <column datatype='string' name='City' ordinal='5' />
+            <column datatype='string' name='Education Level' ordinal='6' />
+            <column datatype='date' name='Birthdate' ordinal='7' />
+            <column datatype='date' name='Hiredate' ordinal='8' />
+            <column datatype='date' name='Termdate' ordinal='9' />
+            <column datatype='string' name='Department' ordinal='10' />
+            <column datatype='string' name='Job Title' ordinal='11' />
+            <column datatype='integer' name='Salary' ordinal='12' />
+            <column datatype='string' name='Performance Rating' ordinal='13' />
+          </columns>
+        </relation>
+        <metadata-records>
+          <metadata-record class='capability'>
+            <remote-name />
+            <remote-type>0</remote-type>
+            <parent-name>[dataset.csv]</parent-name>
+            <remote-alias />
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='character-set'>&quot;UTF-8&quot;</attribute>
+              <attribute datatype='string' name='collation'>&quot;en_US&quot;</attribute>
+              <attribute datatype='string' name='field-delimiter'>&quot;;&quot;</attribute>
+              <attribute datatype='string' name='header-row'>&quot;true&quot;</attribute>
+              <attribute datatype='string' name='locale'>&quot;en_US&quot;</attribute>
+              <attribute datatype='string' name='single-char'>&quot;&quot;</attribute>
+            </attributes>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Employee_ID</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[Employee_ID]</local-name>
+            <parent-name>[dataset.csv]</parent-name>
+            <remote-alias>Employee_ID</remote-alias>
+            <ordinal>0</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RUS' />
+            <object-id>[dataset.csv_05DABE7987C242B48563C86031643115]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>First Name</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[First Name]</local-name>
+            <parent-name>[dataset.csv]</parent-name>
+            <remote-alias>First Name</remote-alias>
+            <ordinal>1</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RUS' />
+            <object-id>[dataset.csv_05DABE7987C242B48563C86031643115]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Last Name</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[Last Name]</local-name>
+            <parent-name>[dataset.csv]</parent-name>
+            <remote-alias>Last Name</remote-alias>
+            <ordinal>2</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RUS' />
+            <object-id>[dataset.csv_05DABE7987C242B48563C86031643115]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Gender</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[Gender]</local-name>
+            <parent-name>[dataset.csv]</parent-name>
+            <remote-alias>Gender</remote-alias>
+            <ordinal>3</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RUS' />
+            <object-id>[dataset.csv_05DABE7987C242B48563C86031643115]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>State</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[State]</local-name>
+            <parent-name>[dataset.csv]</parent-name>
+            <remote-alias>State</remote-alias>
+            <ordinal>4</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RUS' />
+            <object-id>[dataset.csv_05DABE7987C242B48563C86031643115]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>City</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[City]</local-name>
+            <parent-name>[dataset.csv]</parent-name>
+            <remote-alias>City</remote-alias>
+            <ordinal>5</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RUS' />
+            <object-id>[dataset.csv_05DABE7987C242B48563C86031643115]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Education Level</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[Education Level]</local-name>
+            <parent-name>[dataset.csv]</parent-name>
+            <remote-alias>Education Level</remote-alias>
+            <ordinal>6</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RUS' />
+            <object-id>[dataset.csv_05DABE7987C242B48563C86031643115]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Birthdate</remote-name>
+            <remote-type>133</remote-type>
+            <local-name>[Birthdate]</local-name>
+            <parent-name>[dataset.csv]</parent-name>
+            <remote-alias>Birthdate</remote-alias>
+            <ordinal>7</ordinal>
+            <local-type>date</local-type>
+            <aggregation>Year</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[dataset.csv_05DABE7987C242B48563C86031643115]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Hiredate</remote-name>
+            <remote-type>133</remote-type>
+            <local-name>[Hiredate]</local-name>
+            <parent-name>[dataset.csv]</parent-name>
+            <remote-alias>Hiredate</remote-alias>
+            <ordinal>8</ordinal>
+            <local-type>date</local-type>
+            <aggregation>Year</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[dataset.csv_05DABE7987C242B48563C86031643115]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Termdate</remote-name>
+            <remote-type>133</remote-type>
+            <local-name>[Termdate]</local-name>
+            <parent-name>[dataset.csv]</parent-name>
+            <remote-alias>Termdate</remote-alias>
+            <ordinal>9</ordinal>
+            <local-type>date</local-type>
+            <aggregation>Year</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[dataset.csv_05DABE7987C242B48563C86031643115]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Department</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[Department]</local-name>
+            <parent-name>[dataset.csv]</parent-name>
+            <remote-alias>Department</remote-alias>
+            <ordinal>10</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RUS' />
+            <object-id>[dataset.csv_05DABE7987C242B48563C86031643115]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Job Title</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[Job Title]</local-name>
+            <parent-name>[dataset.csv]</parent-name>
+            <remote-alias>Job Title</remote-alias>
+            <ordinal>11</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RUS' />
+            <object-id>[dataset.csv_05DABE7987C242B48563C86031643115]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Salary</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[Salary]</local-name>
+            <parent-name>[dataset.csv]</parent-name>
+            <remote-alias>Salary</remote-alias>
+            <ordinal>12</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[dataset.csv_05DABE7987C242B48563C86031643115]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Performance Rating</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[Performance Rating]</local-name>
+            <parent-name>[dataset.csv]</parent-name>
+            <remote-alias>Performance Rating</remote-alias>
+            <ordinal>13</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RUS' />
+            <object-id>[dataset.csv_05DABE7987C242B48563C86031643115]</object-id>
+          </metadata-record>
+        </metadata-records>
+      </connection>
+      <aliases enabled='yes' />
+      <column caption='Total Hired' datatype='integer' name='[Calculation_1319554736996196352]' role='measure' type='quantitative'>
+        <calculation class='tableau' formula='COUNT([Employee_ID])' />
+      </column>
+      <column caption='Total Terminated' datatype='integer' name='[Calculation_1319554736996380673]' role='measure' type='quantitative'>
+        <calculation class='tableau' formula='COUNT (IF NOT ISNULL([Termdate])THEN [Employee_ID] END)' />
+      </column>
+      <column caption='Total activate' datatype='integer' name='[Calculation_1319554736997285890]' role='measure' type='quantitative'>
+        <calculation class='tableau' formula='COUNT(IF ISNULL([Termdate])THEN [Employee_ID] END)' />
+      </column>
+      <column caption='Location' datatype='string' name='[Calculation_1319554737028177925]' role='dimension' type='nominal'>
+        <calculation class='tableau' formula='CASE [State]&#13;&#10;    WHEN &apos;New York&apos; THEN &apos;HQ&apos;&#13;&#10;    ELSE &apos;Branch&apos;&#13;&#10;END' />
+      </column>
+      <column datatype='string' name='[City]' role='dimension' semantic-role='[City].[Name]' type='nominal' />
+      <column caption='Employee ID' datatype='string' name='[Employee_ID]' role='dimension' type='nominal' />
+      <column datatype='string' name='[Gender]' role='dimension' type='nominal' />
+      <column datatype='string' name='[State]' role='dimension' semantic-role='[State].[Name]' type='nominal' />
+      <column caption='dataset.csv' datatype='table' name='[__tableau_internal_object_id__].[dataset.csv_05DABE7987C242B48563C86031643115]' role='measure' type='quantitative' />
+      <column-instance column='[Calculation_1319554737028177925]' derivation='None' name='[none:Calculation_1319554737028177925:nk]' pivot='key' type='nominal' />
+      <column-instance column='[Gender]' derivation='None' name='[none:Gender:nk]' pivot='key' type='nominal' />
+      <drill-paths>
+        <drill-path name='Department, Job Title'>
+          <field>[Department]</field>
+          <field>[Job Title]</field>
+        </drill-path>
+        <drill-path name='State, City'>
+          <field>[State]</field>
+          <field>[City]</field>
+        </drill-path>
+      </drill-paths>
+      <extract _.fcp.VConnDownstreamExtractsWithWarnings.true...user-specific='false' count='-1' enabled='true' object-id='' units='records'>
+        <connection access_mode='readonly' author-locale='en_US' class='hyper' dbname='Data/TableauTemp/#TableauTemp_1l6mvu60qz2aof10eb2c70yswwsm.hyper' default-settings='hyper' schema='Extract' sslmode='' tablename='Extract' update-time='08/25/2025 06:25:29 AM' username='tableau_internal_user'>
+          <relation name='Extract' table='[Extract].[Extract]' type='table' />
+          <metadata-records>
+            <metadata-record class='column'>
+              <remote-name>Employee_ID</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[Employee_ID]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>Employee_ID</remote-alias>
+              <ordinal>0</ordinal>
+              <family>dataset.csv</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>8950</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='0' name='LEN_RUS' />
+              <object-id>[dataset.csv_05DABE7987C242B48563C86031643115]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>First Name</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[First Name]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>First Name</remote-alias>
+              <ordinal>1</ordinal>
+              <family>dataset.csv</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>644</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='0' name='LEN_RUS' />
+              <object-id>[dataset.csv_05DABE7987C242B48563C86031643115]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>Last Name</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[Last Name]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>Last Name</remote-alias>
+              <ordinal>2</ordinal>
+              <family>dataset.csv</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>1022</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='0' name='LEN_RUS' />
+              <object-id>[dataset.csv_05DABE7987C242B48563C86031643115]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>Gender</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[Gender]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>Gender</remote-alias>
+              <ordinal>3</ordinal>
+              <family>dataset.csv</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>2</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='0' name='LEN_RUS' />
+              <object-id>[dataset.csv_05DABE7987C242B48563C86031643115]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>State</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[State]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>State</remote-alias>
+              <ordinal>4</ordinal>
+              <family>dataset.csv</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>8</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='0' name='LEN_RUS' />
+              <object-id>[dataset.csv_05DABE7987C242B48563C86031643115]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>City</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[City]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>City</remote-alias>
+              <ordinal>5</ordinal>
+              <family>dataset.csv</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>25</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='0' name='LEN_RUS' />
+              <object-id>[dataset.csv_05DABE7987C242B48563C86031643115]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>Education Level</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[Education Level]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>Education Level</remote-alias>
+              <ordinal>6</ordinal>
+              <family>dataset.csv</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>4</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='0' name='LEN_RUS' />
+              <object-id>[dataset.csv_05DABE7987C242B48563C86031643115]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>Birthdate</remote-name>
+              <remote-type>133</remote-type>
+              <local-name>[Birthdate]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>Birthdate</remote-alias>
+              <ordinal>7</ordinal>
+              <family>dataset.csv</family>
+              <local-type>date</local-type>
+              <aggregation>Year</aggregation>
+              <approx-count>4334</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[dataset.csv_05DABE7987C242B48563C86031643115]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>Hiredate</remote-name>
+              <remote-type>133</remote-type>
+              <local-name>[Hiredate]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>Hiredate</remote-alias>
+              <ordinal>8</ordinal>
+              <family>dataset.csv</family>
+              <local-type>date</local-type>
+              <aggregation>Year</aggregation>
+              <approx-count>2566</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[dataset.csv_05DABE7987C242B48563C86031643115]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>Termdate</remote-name>
+              <remote-type>133</remote-type>
+              <local-name>[Termdate]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>Termdate</remote-alias>
+              <ordinal>9</ordinal>
+              <family>dataset.csv</family>
+              <local-type>date</local-type>
+              <aggregation>Year</aggregation>
+              <approx-count>655</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[dataset.csv_05DABE7987C242B48563C86031643115]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>Department</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[Department]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>Department</remote-alias>
+              <ordinal>10</ordinal>
+              <family>dataset.csv</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>7</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='0' name='LEN_RUS' />
+              <object-id>[dataset.csv_05DABE7987C242B48563C86031643115]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>Job Title</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[Job Title]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>Job Title</remote-alias>
+              <ordinal>11</ordinal>
+              <family>dataset.csv</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>28</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='0' name='LEN_RUS' />
+              <object-id>[dataset.csv_05DABE7987C242B48563C86031643115]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>Salary</remote-name>
+              <remote-type>20</remote-type>
+              <local-name>[Salary]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>Salary</remote-alias>
+              <ordinal>12</ordinal>
+              <family>dataset.csv</family>
+              <local-type>integer</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>4845</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[dataset.csv_05DABE7987C242B48563C86031643115]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>Performance Rating</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[Performance Rating]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>Performance Rating</remote-alias>
+              <ordinal>13</ordinal>
+              <family>dataset.csv</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>4</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='0' name='LEN_RUS' />
+              <object-id>[dataset.csv_05DABE7987C242B48563C86031643115]</object-id>
+            </metadata-record>
+          </metadata-records>
+        </connection>
+      </extract>
+      <layout dim-ordering='alphabetic' measure-ordering='alphabetic' show-structure='true' />
+      <style>
+        <style-rule element='mark'>
+          <encoding attr='color' field='[none:Calculation_1319554737028177925:nk]' type='palette'>
+            <map to='#03c4a1'>
+              <bucket>&quot;HQ&quot;</bucket>
+            </map>
+            <map to='#777777'>
+              <bucket>&quot;Branch&quot;</bucket>
+            </map>
+          </encoding>
+          <encoding attr='color' field='[none:Gender:nk]' type='palette'>
+            <map to='#029a7e'>
+              <bucket>&quot;Male&quot;</bucket>
+            </map>
+            <map to='#04f7ca'>
+              <bucket>&quot;Female&quot;</bucket>
+            </map>
+          </encoding>
+        </style-rule>
+      </style>
+      <semantic-values>
+        <semantic-value key='[Country].[Name]' value='&quot;United States&quot;' />
+        <semantic-value key='[State].[Name]' value='%null%' />
+      </semantic-values>
+      <object-graph>
+        <objects>
+          <object caption='dataset.csv' id='dataset.csv_05DABE7987C242B48563C86031643115'>
+            <properties context=''>
+              <relation connection='textscan.0jbzsfv1208ay41ad9muv051qe44' name='dataset.csv' table='[dataset#csv]' type='table'>
+                <columns character-set='UTF-8' header='yes' locale='en_US' separator=';'>
+                  <column datatype='string' name='Employee_ID' ordinal='0' />
+                  <column datatype='string' name='First Name' ordinal='1' />
+                  <column datatype='string' name='Last Name' ordinal='2' />
+                  <column datatype='string' name='Gender' ordinal='3' />
+                  <column datatype='string' name='State' ordinal='4' />
+                  <column datatype='string' name='City' ordinal='5' />
+                  <column datatype='string' name='Education Level' ordinal='6' />
+                  <column datatype='date' name='Birthdate' ordinal='7' />
+                  <column datatype='date' name='Hiredate' ordinal='8' />
+                  <column datatype='date' name='Termdate' ordinal='9' />
+                  <column datatype='string' name='Department' ordinal='10' />
+                  <column datatype='string' name='Job Title' ordinal='11' />
+                  <column datatype='integer' name='Salary' ordinal='12' />
+                  <column datatype='string' name='Performance Rating' ordinal='13' />
+                </columns>
+              </relation>
+            </properties>
+            <properties context='extract'>
+              <relation name='Extract' table='[Extract].[Extract]' type='table' />
+            </properties>
+          </object>
+        </objects>
+      </object-graph>
+    </datasource>
+  </datasources>
+  <mapsources>
+    <mapsource name='Tableau' />
+  </mapsources>
+  <worksheets>
+    <worksheet name='BAN Active'>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='dataset' name='federated.14b5g9n1vuhknz1e4txem1ik3h1q' />
+          </datasources>
+          <datasource-dependencies datasource='federated.14b5g9n1vuhknz1e4txem1ik3h1q'>
+            <column caption='Total activate' datatype='integer' name='[Calculation_1319554736997285890]' role='measure' type='quantitative'>
+              <calculation class='tableau' formula='COUNT(IF ISNULL([Termdate])THEN [Employee_ID] END)' />
+            </column>
+            <column caption='Employee ID' datatype='string' name='[Employee_ID]' role='dimension' type='nominal' />
+            <column datatype='date' name='[Termdate]' role='dimension' type='ordinal' />
+            <column-instance column='[Calculation_1319554736997285890]' derivation='User' name='[usr:Calculation_1319554736997285890:qk]' pivot='key' type='quantitative' />
+          </datasource-dependencies>
+          <aggregation value='true' />
+        </view>
+        <style>
+          <style-rule element='table'>
+            <format attr='background-color' value='#1b1b1b' />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Automatic' />
+            <encodings>
+              <text column='[federated.14b5g9n1vuhknz1e4txem1ik3h1q].[usr:Calculation_1319554736997285890:qk]' />
+            </encodings>
+            <customized-label>
+              <formatted-text>
+                <run fontcolor='#f5f5f5' fontsize='18'>Æ&#10;</run>
+                <run fontcolor='#f5f5f5' fontsize='18'><![CDATA[<[federated.14b5g9n1vuhknz1e4txem1ik3h1q].[usr:Calculation_1319554736997285890:qk]>]]></run>
+              </formatted-text>
+            </customized-label>
+            <style>
+              <style-rule element='cell'>
+                <format attr='text-align' value='center' />
+              </style-rule>
+              <style-rule element='mark'>
+                <format attr='mark-labels-show' value='true' />
+                <format attr='mark-labels-cull' value='true' />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows />
+        <cols />
+      </table>
+      <simple-id uuid='{25714383-232A-4CDD-8C86-04FBC40331C4}' />
+    </worksheet>
+    <worksheet name='BAN Hired'>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='dataset' name='federated.14b5g9n1vuhknz1e4txem1ik3h1q' />
+          </datasources>
+          <datasource-dependencies datasource='federated.14b5g9n1vuhknz1e4txem1ik3h1q'>
+            <column caption='Total Hired' datatype='integer' name='[Calculation_1319554736996196352]' role='measure' type='quantitative'>
+              <calculation class='tableau' formula='COUNT([Employee_ID])' />
+            </column>
+            <column caption='Employee ID' datatype='string' name='[Employee_ID]' role='dimension' type='nominal' />
+            <column-instance column='[Calculation_1319554736996196352]' derivation='User' name='[usr:Calculation_1319554736996196352:qk]' pivot='key' type='quantitative' />
+          </datasource-dependencies>
+          <aggregation value='true' />
+        </view>
+        <style>
+          <style-rule element='table'>
+            <format attr='background-color' value='#1b1b1b' />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Automatic' />
+            <encodings>
+              <text column='[federated.14b5g9n1vuhknz1e4txem1ik3h1q].[usr:Calculation_1319554736996196352:qk]' />
+            </encodings>
+            <customized-label>
+              <formatted-text>
+                <run fontcolor='#f5f5f5' fontsize='18'>&lt;</run>
+                <run fontcolor='#f5f5f5' fontsize='18'>[federated.14b5g9n1vuhknz1e4txem1ik3h1q].[usr:Calculation_1319554736996196352:qk]</run>
+                <run fontcolor='#f5f5f5' fontsize='18'>&gt;</run>
+              </formatted-text>
+            </customized-label>
+            <style>
+              <style-rule element='cell'>
+                <format attr='text-align' value='center' />
+              </style-rule>
+              <style-rule element='mark'>
+                <format attr='mark-labels-show' value='true' />
+                <format attr='mark-labels-cull' value='true' />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows />
+        <cols />
+      </table>
+      <simple-id uuid='{C94F7B9C-1FBD-4E1F-BEE5-BBD0649BAC11}' />
+    </worksheet>
+    <worksheet name='BAN Terminate'>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='dataset' name='federated.14b5g9n1vuhknz1e4txem1ik3h1q' />
+          </datasources>
+          <datasource-dependencies datasource='federated.14b5g9n1vuhknz1e4txem1ik3h1q'>
+            <column caption='Total Terminated' datatype='integer' name='[Calculation_1319554736996380673]' role='measure' type='quantitative'>
+              <calculation class='tableau' formula='COUNT (IF NOT ISNULL([Termdate])THEN [Employee_ID] END)' />
+            </column>
+            <column caption='Employee ID' datatype='string' name='[Employee_ID]' role='dimension' type='nominal' />
+            <column datatype='date' name='[Termdate]' role='dimension' type='ordinal' />
+            <column-instance column='[Calculation_1319554736996380673]' derivation='User' name='[usr:Calculation_1319554736996380673:qk]' pivot='key' type='quantitative' />
+          </datasource-dependencies>
+          <aggregation value='true' />
+        </view>
+        <style>
+          <style-rule element='table'>
+            <format attr='background-color' value='#1b1b1b' />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Automatic' />
+            <encodings>
+              <text column='[federated.14b5g9n1vuhknz1e4txem1ik3h1q].[usr:Calculation_1319554736996380673:qk]' />
+            </encodings>
+            <customized-label>
+              <formatted-text>
+                <run fontcolor='#f5f5f5' fontsize='18'>Æ&#10;</run>
+                <run fontcolor='#f5f5f5' fontsize='18'>Æ&#10;</run>
+                <run fontcolor='#f5f5f5' fontsize='18'><![CDATA[<[federated.14b5g9n1vuhknz1e4txem1ik3h1q].[usr:Calculation_1319554736996380673:qk]>]]></run>
+              </formatted-text>
+            </customized-label>
+            <style>
+              <style-rule element='cell'>
+                <format attr='text-align' value='center' />
+              </style-rule>
+              <style-rule element='mark'>
+                <format attr='mark-labels-show' value='true' />
+                <format attr='mark-labels-cull' value='true' />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows />
+        <cols />
+      </table>
+      <simple-id uuid='{BA0FF9AE-1060-4F51-9C2B-0C856DE953FF}' />
+    </worksheet>
+    <worksheet name='Gender'>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='dataset' name='federated.14b5g9n1vuhknz1e4txem1ik3h1q' />
+          </datasources>
+          <datasource-dependencies datasource='federated.14b5g9n1vuhknz1e4txem1ik3h1q'>
+            <column caption='Total Hired' datatype='integer' name='[Calculation_1319554736996196352]' role='measure' type='quantitative'>
+              <calculation class='tableau' formula='COUNT([Employee_ID])' />
+            </column>
+            <column caption='AVG(0)' datatype='real' name='[Calculation_1319554737031798793]' role='measure' type='quantitative' user:unnamed='Gender'>
+              <calculation class='tableau' formula='AVG(0)' />
+            </column>
+            <column caption='Employee ID' datatype='string' name='[Employee_ID]' role='dimension' type='nominal' />
+            <column datatype='string' name='[Gender]' role='dimension' type='nominal' />
+            <column-instance column='[Gender]' derivation='None' name='[none:Gender:nk]' pivot='key' type='nominal' />
+            <column-instance column='[Calculation_1319554736996196352]' derivation='User' name='[usr:Calculation_1319554736996196352:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[Calculation_1319554737031798793]' derivation='User' name='[usr:Calculation_1319554737031798793:qk]' pivot='key' type='quantitative' />
+          </datasource-dependencies>
+          <aggregation value='true' />
+        </view>
+        <style>
+          <style-rule element='axis'>
+            <format attr='tick-color' value='#00000000' />
+            <format attr='stroke-size' value='0' />
+            <format attr='line-visibility' value='off' />
+            <format attr='display' class='0' field='[federated.14b5g9n1vuhknz1e4txem1ik3h1q].[usr:Calculation_1319554737031798793:qk]' scope='cols' value='false' />
+            <format attr='display' class='1' field='[federated.14b5g9n1vuhknz1e4txem1ik3h1q].[usr:Calculation_1319554737031798793:qk]' scope='cols' value='false' />
+            <encoding attr='space' class='1' field='[federated.14b5g9n1vuhknz1e4txem1ik3h1q].[usr:Calculation_1319554737031798793:qk]' field-type='quantitative' fold='true' scope='cols' type='space' />
+          </style-rule>
+          <style-rule element='table'>
+            <format attr='background-color' value='#1b1b1b' />
+          </style-rule>
+          <style-rule element='worksheet'>
+            <format attr='display-field-labels' scope='rows' value='false' />
+          </style-rule>
+          <style-rule element='gridline'>
+            <format attr='stroke-size' value='0' />
+          </style-rule>
+          <style-rule element='zeroline'>
+            <format attr='stroke-size' value='0' />
+            <format attr='line-visibility' value='off' />
+          </style-rule>
+          <style-rule element='table-div'>
+            <format attr='stroke-size' scope='rows' value='0' />
+            <format attr='line-visibility' scope='rows' value='off' />
+            <format attr='stroke-size' scope='cols' value='0' />
+            <format attr='line-visibility' scope='cols' value='off' />
+          </style-rule>
+        </style>
+        <panes>
+          <pane id='2' selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Pie' />
+            <style>
+              <style-rule element='cell'>
+                <format attr='text-align' value='center' />
+              </style-rule>
+              <style-rule element='mark'>
+                <format attr='mark-labels-cull' value='true' />
+                <format attr='mark-labels-show' value='false' />
+                <format attr='mark-color' value='#03c4a1' />
+                <format attr='mark-transparency' value='255' />
+              </style-rule>
+            </style>
+          </pane>
+          <pane id='3' selection-relaxation-option='selection-relaxation-allow' x-axis-name='[federated.14b5g9n1vuhknz1e4txem1ik3h1q].[usr:Calculation_1319554737031798793:qk]'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Pie' />
+            <mark-sizing mark-sizing-setting='marks-scaling-off' />
+            <encodings>
+              <color column='[federated.14b5g9n1vuhknz1e4txem1ik3h1q].[none:Gender:nk]' />
+            </encodings>
+            <style>
+              <style-rule element='cell'>
+                <format attr='text-align' value='center' />
+              </style-rule>
+              <style-rule element='mark'>
+                <format attr='mark-labels-cull' value='true' />
+                <format attr='mark-labels-show' value='false' />
+                <format attr='mark-color' value='#03c4a1' />
+                <format attr='mark-transparency' value='255' />
+                <format attr='size' value='1.5712155103683472' />
+              </style-rule>
+            </style>
+          </pane>
+          <pane id='4' selection-relaxation-option='selection-relaxation-allow' x-axis-name='[federated.14b5g9n1vuhknz1e4txem1ik3h1q].[usr:Calculation_1319554737031798793:qk]' x-index='1'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Pie' />
+            <encodings>
+              <text column='[federated.14b5g9n1vuhknz1e4txem1ik3h1q].[usr:Calculation_1319554736996196352:qk]' />
+            </encodings>
+            <style>
+              <style-rule element='cell'>
+                <format attr='text-align' value='center' />
+              </style-rule>
+              <style-rule element='mark'>
+                <format attr='mark-labels-cull' value='true' />
+                <format attr='mark-color' value='#555555' />
+                <format attr='mark-transparency' value='255' />
+                <format attr='mark-labels-show' value='true' />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows />
+        <cols>([federated.14b5g9n1vuhknz1e4txem1ik3h1q].[usr:Calculation_1319554737031798793:qk] + [federated.14b5g9n1vuhknz1e4txem1ik3h1q].[usr:Calculation_1319554737031798793:qk])</cols>
+      </table>
+      <simple-id uuid='{2DB6DCCA-ABA0-4C80-99C2-283934431209}' />
+    </worksheet>
+    <worksheet name='Hired by Year'>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='dataset' name='federated.14b5g9n1vuhknz1e4txem1ik3h1q' />
+          </datasources>
+          <datasource-dependencies datasource='federated.14b5g9n1vuhknz1e4txem1ik3h1q'>
+            <column caption='Total Hired' datatype='integer' name='[Calculation_1319554736996196352]' role='measure' type='quantitative'>
+              <calculation class='tableau' formula='COUNT([Employee_ID])' />
+            </column>
+            <column caption='Employee ID' datatype='string' name='[Employee_ID]' role='dimension' type='nominal' />
+            <column datatype='date' name='[Hiredate]' role='dimension' type='ordinal' />
+            <column-instance column='[Calculation_1319554736996196352]' derivation='User' name='[usr:Calculation_1319554736996196352:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[Hiredate]' derivation='Year' name='[yr:Hiredate:ok]' pivot='key' type='ordinal' />
+          </datasource-dependencies>
+          <aggregation value='true' />
+        </view>
+        <style>
+          <style-rule element='axis'>
+            <encoding attr='space' class='0' domain-expand='false' field='[federated.14b5g9n1vuhknz1e4txem1ik3h1q].[usr:Calculation_1319554736996196352:qk]' field-type='quantitative' scope='rows' type='space' />
+            <encoding attr='space' class='1' field='[federated.14b5g9n1vuhknz1e4txem1ik3h1q].[usr:Calculation_1319554736996196352:qk]' field-type='quantitative' fold='true' scope='rows' synchronized='true' type='space' />
+            <format attr='display' class='0' field='[federated.14b5g9n1vuhknz1e4txem1ik3h1q].[usr:Calculation_1319554736996196352:qk]' scope='rows' value='false' />
+            <format attr='display' class='1' field='[federated.14b5g9n1vuhknz1e4txem1ik3h1q].[usr:Calculation_1319554736996196352:qk]' scope='rows' value='false' />
+          </style-rule>
+          <style-rule element='table'>
+            <format attr='background-color' value='#1b1b1b' />
+          </style-rule>
+          <style-rule element='gridline'>
+            <format attr='stroke-size' value='0' />
+          </style-rule>
+          <style-rule element='table-div'>
+            <format attr='stroke-size' scope='rows' value='0' />
+            <format attr='line-visibility' scope='rows' value='off' />
+            <format attr='stroke-size' scope='cols' value='0' />
+            <format attr='line-visibility' scope='cols' value='off' />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Automatic' />
+            <style>
+              <style-rule element='cell'>
+                <format attr='text-align' value='center' />
+              </style-rule>
+              <style-rule element='mark'>
+                <format attr='mark-labels-cull' value='true' />
+                <format attr='mark-labels-show' value='false' />
+                <format attr='mark-color' value='#03c4a1' />
+              </style-rule>
+            </style>
+          </pane>
+          <pane id='1' selection-relaxation-option='selection-relaxation-allow' y-axis-name='[federated.14b5g9n1vuhknz1e4txem1ik3h1q].[usr:Calculation_1319554736996196352:qk]'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Automatic' />
+            <mark-sizing mark-sizing-setting='marks-scaling-off' />
+            <style>
+              <style-rule element='cell'>
+                <format attr='text-align' value='center' />
+              </style-rule>
+              <style-rule element='mark'>
+                <format attr='mark-labels-cull' value='true' />
+                <format attr='mark-labels-show' value='false' />
+                <format attr='mark-color' value='#03c4a1' />
+                <format attr='size' value='0.66966849565505981' />
+              </style-rule>
+            </style>
+          </pane>
+          <pane id='2' selection-relaxation-option='selection-relaxation-allow' y-axis-name='[federated.14b5g9n1vuhknz1e4txem1ik3h1q].[usr:Calculation_1319554736996196352:qk]' y-index='1'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Area' />
+            <style>
+              <style-rule element='cell'>
+                <format attr='text-align' value='center' />
+              </style-rule>
+              <style-rule element='mark'>
+                <format attr='mark-labels-cull' value='true' />
+                <format attr='mark-labels-show' value='false' />
+                <format attr='mark-color' value='#03c4a1' />
+                <format attr='mark-transparency' value='39' />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows>([federated.14b5g9n1vuhknz1e4txem1ik3h1q].[usr:Calculation_1319554736996196352:qk] + [federated.14b5g9n1vuhknz1e4txem1ik3h1q].[usr:Calculation_1319554736996196352:qk])</rows>
+        <cols>[federated.14b5g9n1vuhknz1e4txem1ik3h1q].[yr:Hiredate:ok]</cols>
+      </table>
+      <simple-id uuid='{A40D00E5-C5E7-4A5A-AEAC-89BB196E8C46}' />
+    </worksheet>
+    <worksheet name='Location'>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='dataset' name='federated.14b5g9n1vuhknz1e4txem1ik3h1q' />
+          </datasources>
+          <datasource-dependencies datasource='federated.14b5g9n1vuhknz1e4txem1ik3h1q'>
+            <column caption='Total activate' datatype='integer' name='[Calculation_1319554736997285890]' role='measure' type='quantitative'>
+              <calculation class='tableau' formula='COUNT(IF ISNULL([Termdate])THEN [Employee_ID] END)' />
+            </column>
+            <column caption='Location' datatype='string' name='[Calculation_1319554737028177925]' role='dimension' type='nominal'>
+              <calculation class='tableau' formula='CASE [State]&#13;&#10;    WHEN &apos;New York&apos; THEN &apos;HQ&apos;&#13;&#10;    ELSE &apos;Branch&apos;&#13;&#10;END' />
+            </column>
+            <column caption='Employee ID' datatype='string' name='[Employee_ID]' role='dimension' type='nominal' />
+            <column datatype='string' name='[State]' role='dimension' semantic-role='[State].[Name]' type='nominal' />
+            <column datatype='date' name='[Termdate]' role='dimension' type='ordinal' />
+            <column-instance column='[Calculation_1319554737028177925]' derivation='None' name='[none:Calculation_1319554737028177925:nk]' pivot='key' type='nominal' />
+            <column-instance column='[Calculation_1319554736997285890]' derivation='User' name='[usr:Calculation_1319554736997285890:qk]' pivot='key' type='quantitative' />
+          </datasource-dependencies>
+          <manual-sort column='[federated.14b5g9n1vuhknz1e4txem1ik3h1q].[none:Calculation_1319554737028177925:nk]' direction='ASC'>
+            <dictionary>
+              <bucket>&quot;HQ&quot;</bucket>
+              <bucket>&quot;Branch&quot;</bucket>
+            </dictionary>
+          </manual-sort>
+          <aggregation value='true' />
+        </view>
+        <style>
+          <style-rule element='axis'>
+            <format attr='display' class='0' field='[federated.14b5g9n1vuhknz1e4txem1ik3h1q].[usr:Calculation_1319554736997285890:qk]' scope='rows' value='false' />
+            <format attr='tick-color' value='#00000000' />
+            <format attr='stroke-size' value='0' />
+            <format attr='line-visibility' value='off' />
+          </style-rule>
+          <style-rule element='table'>
+            <format attr='background-color' value='#1b1b1b' />
+          </style-rule>
+          <style-rule element='worksheet'>
+            <format attr='display-field-labels' scope='rows' value='false' />
+          </style-rule>
+          <style-rule element='gridline'>
+            <format attr='stroke-size' value='0' />
+          </style-rule>
+          <style-rule element='zeroline'>
+            <format attr='stroke-size' value='0' />
+            <format attr='line-visibility' value='off' />
+          </style-rule>
+          <style-rule element='table-div'>
+            <format attr='stroke-size' scope='rows' value='0' />
+            <format attr='line-visibility' scope='rows' value='off' />
+            <format attr='stroke-size' scope='cols' value='0' />
+            <format attr='line-visibility' scope='cols' value='off' />
+          </style-rule>
+        </style>
+        <panes>
+          <pane id='2' selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Bar' />
+            <encodings>
+              <color column='[federated.14b5g9n1vuhknz1e4txem1ik3h1q].[none:Calculation_1319554737028177925:nk]' />
+            </encodings>
+            <style>
+              <style-rule element='cell'>
+                <format attr='text-align' value='center' />
+              </style-rule>
+              <style-rule element='mark'>
+                <format attr='mark-labels-cull' value='true' />
+                <format attr='mark-labels-show' value='false' />
+                <format attr='mark-color' value='#03c4a1' />
+                <format attr='mark-transparency' value='255' />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows>[federated.14b5g9n1vuhknz1e4txem1ik3h1q].[usr:Calculation_1319554736997285890:qk]</rows>
+        <cols>[federated.14b5g9n1vuhknz1e4txem1ik3h1q].[none:Calculation_1319554737028177925:nk]</cols>
+      </table>
+      <simple-id uuid='{60144F29-B51C-4A46-95B1-453A24A3C1AB}' />
+    </worksheet>
+    <worksheet name='Map state'>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='dataset' name='federated.14b5g9n1vuhknz1e4txem1ik3h1q' />
+          </datasources>
+          <mapsources>
+            <mapsource name='Tableau' />
+          </mapsources>
+          <datasource-dependencies datasource='federated.14b5g9n1vuhknz1e4txem1ik3h1q'>
+            <column caption='Total Hired' datatype='integer' name='[Calculation_1319554736996196352]' role='measure' type='quantitative'>
+              <calculation class='tableau' formula='COUNT([Employee_ID])' />
+            </column>
+            <column caption='Location' datatype='string' name='[Calculation_1319554737028177925]' role='dimension' type='nominal'>
+              <calculation class='tableau' formula='CASE [State]&#13;&#10;    WHEN &apos;New York&apos; THEN &apos;HQ&apos;&#13;&#10;    ELSE &apos;Branch&apos;&#13;&#10;END' />
+            </column>
+            <column datatype='string' name='[City]' role='dimension' semantic-role='[City].[Name]' type='nominal' />
+            <column caption='Employee ID' datatype='string' name='[Employee_ID]' role='dimension' type='nominal' />
+            <column datatype='string' name='[State]' role='dimension' semantic-role='[State].[Name]' type='nominal' />
+            <column-instance column='[Calculation_1319554737028177925]' derivation='None' name='[none:Calculation_1319554737028177925:nk]' pivot='key' type='nominal' />
+            <column-instance column='[City]' derivation='None' name='[none:City:nk]' pivot='key' type='nominal' />
+            <column-instance column='[State]' derivation='None' name='[none:State:nk]' pivot='key' type='nominal' />
+            <column-instance column='[Calculation_1319554736996196352]' derivation='User' name='[usr:Calculation_1319554736996196352:qk]' pivot='key' type='quantitative' />
+          </datasource-dependencies>
+          <aggregation value='true' />
+        </view>
+        <style>
+          <style-rule element='axis'>
+            <format attr='tick-color' value='#00000000' />
+            <format attr='stroke-size' value='0' />
+            <format attr='line-visibility' value='off' />
+            <encoding attr='space' class='0' field='[federated.14b5g9n1vuhknz1e4txem1ik3h1q].[Longitude (generated)]' field-type='quantitative' max='-6702707.500565595' min='-10995227.915936572' projection='EPSG:3857' range-type='fixed' scope='cols' type='space' />
+            <encoding attr='space' class='0' field='[federated.14b5g9n1vuhknz1e4txem1ik3h1q].[Latitude (generated)]' field-type='quantitative' max='6337130.4043704309' min='3877293.298036084' projection='EPSG:3857' range-type='fixed' scope='rows' type='space' />
+          </style-rule>
+          <style-rule element='mark'>
+            <encoding attr='color' field='[federated.14b5g9n1vuhknz1e4txem1ik3h1q].[usr:Calculation_1319554736996196352:qk]' type='custom-interpolated'>
+              <color-palette custom='true' name='' type='ordered-sequential'>
+                <color>#f1f1f1</color>
+                <color>#d5ece8</color>
+                <color>#bae8df</color>
+                <color>#a0e3d7</color>
+                <color>#87dfcf</color>
+                <color>#6edac6</color>
+                <color>#57d6bf</color>
+                <color>#41d1b7</color>
+                <color>#2bcdaf</color>
+                <color>#16c8a8</color>
+                <color>#03c4a1</color>
+              </color-palette>
+            </encoding>
+          </style-rule>
+          <style-rule element='table'>
+            <format attr='background-color' value='#1b1b1b' />
+          </style-rule>
+          <style-rule element='worksheet'>
+            <format attr='display-field-labels' scope='rows' value='false' />
+          </style-rule>
+          <style-rule element='gridline'>
+            <format attr='stroke-size' value='0' />
+          </style-rule>
+          <style-rule element='zeroline'>
+            <format attr='stroke-size' value='0' />
+            <format attr='line-visibility' value='off' />
+          </style-rule>
+          <style-rule element='table-div'>
+            <format attr='stroke-size' scope='rows' value='0' />
+            <format attr='line-visibility' scope='rows' value='off' />
+            <format attr='stroke-size' scope='cols' value='0' />
+            <format attr='line-visibility' scope='cols' value='off' />
+          </style-rule>
+          <style-rule element='map-layer'>
+            <format attr='enabled' id='b01002_001e' value='false' />
+            <format attr='enabled' id='b01002_002e' value='false' />
+            <format attr='enabled' id='b01002_003e' value='false' />
+            <format attr='enabled' id='dp02_0001e' value='false' />
+            <format attr='enabled' id='dp02_0015e' value='false' />
+            <format attr='enabled' id='dp03_0027e_plus_dp03_0029e' value='false' />
+            <format attr='enabled' id='dp03_0028e' value='false' />
+            <format attr='enabled' id='dp03_0030e_plus_dp03_0031e' value='false' />
+            <format attr='enabled' id='dp03_0062e' value='false' />
+            <format attr='enabled' id='dp03_0088e' value='false' />
+            <format attr='enabled' id='dp04_0001e' value='false' />
+            <format attr='enabled' id='dp04_0046e' value='false' />
+            <format attr='enabled' id='dp04_0047e' value='false' />
+            <format attr='enabled' id='dp04_0089e' value='false' />
+            <format attr='enabled' id='dp05_0001e' value='false' />
+            <format attr='enabled' id='dp05_0002e_div_dp05_0003e' value='false' />
+            <format attr='enabled' id='dp05_0032e' value='false' />
+            <format attr='enabled' id='dp05_0033e' value='false' />
+            <format attr='enabled' id='dp05_0034e' value='false' />
+            <format attr='enabled' id='dp05_0039e' value='false' />
+            <format attr='enabled' id='dp05_0047e' value='false' />
+            <format attr='enabled' id='dp05_0053e' value='false' />
+            <format attr='enabled' id='dp05_0066e' value='false' />
+            <format attr='enabled' id='dp05_0077e' value='false' />
+            <format attr='enabled' id='background' value='false' />
+            <format attr='enabled' id='barrier_line-land-polygon' value='false' />
+            <format attr='enabled' id='barrier_line-land-line' value='false' />
+            <format attr='enabled' id='national_park' value='false' />
+            <format attr='enabled' id='pitch' value='false' />
+            <format attr='enabled' id='industrial' value='false' />
+            <format attr='enabled' id='built-up-area' value='false' />
+            <format attr='enabled' id='water' value='false' />
+            <format attr='enabled' id='waterway-river-canal' value='false' />
+            <format attr='enabled' id='aeroway-polygon' value='false' />
+            <format attr='enabled' id='aeroway-runway' value='false' />
+            <format attr='enabled' id='aeroway-taxiway' value='false' />
+            <format attr='enabled' id='parks' value='false' />
+            <format attr='enabled' id='landcover_wood' value='false' />
+            <format attr='enabled' id='landcover_scrub' value='false' />
+            <format attr='enabled' id='landcover_grass' value='false' />
+            <format attr='enabled' id='landcover_crop' value='false' />
+            <format attr='enabled' id='admin-0-boundaries-bg' value='false' />
+            <format attr='enabled' id='admin-0-boundaries' value='false' />
+            <format attr='enabled' id='admin-0-boundaries-dispute' value='false' />
+            <format attr='enabled' id='admin-0-label-5th-tier' value='false' />
+            <format attr='enabled' id='admin-0-label-4th-tier' value='false' />
+            <format attr='enabled' id='admin-0-label-3rd-tier' value='false' />
+            <format attr='enabled' id='admin-0-label-2nd-tier' value='false' />
+            <format attr='enabled' id='admin-0-label-1st-tier' value='false' />
+            <format attr='enabled' id='admin-1-label-9th-tier' value='false' />
+            <format attr='enabled' id='admin-1-label-8th-tier' value='false' />
+            <format attr='enabled' id='admin-1-label-7th-tier' value='false' />
+            <format attr='enabled' id='admin-1-label-6th-tier' value='false' />
+            <format attr='enabled' id='admin-1-label-5th-tier' value='false' />
+            <format attr='enabled' id='admin-1-label-4th-tier' value='false' />
+            <format attr='enabled' id='admin-1-label-3rd-tier' value='false' />
+            <format attr='enabled' id='admin-1-label-2nd-tier' value='false' />
+            <format attr='enabled' id='admin-1-label-1st-tier' value='false' />
+            <format attr='enabled' id='us-admin-1-label-abbr-3rd-tier' value='false' />
+            <format attr='enabled' id='us-admin-1-label-abbr-2nd-tier' value='false' />
+            <format attr='enabled' id='us-admin-1-label-abbr-1st-tier' value='false' />
+            <format attr='enabled' id='admin-0-boundaries-bg-sub' value='false' />
+            <format attr='enabled' id='admin-1-boundaries-sm-parents-bg' value='false' />
+            <format attr='enabled' id='admin-1-boundaries-md-parents-bg' value='false' />
+            <format attr='enabled' id='admin-1-boundaries-lg-parents-bg' value='false' />
+            <format attr='enabled' id='admin-0-boundaries-dispute-sub' value='false' />
+            <format attr='enabled' id='admin-0-boundaries-sub' value='false' />
+            <format attr='enabled' id='admin-1-boundaries-supress' value='false' />
+            <format attr='enabled' id='admin-1-boundaries-sm-parents' value='false' />
+            <format attr='enabled' id='admin-1-boundaries-md-parents' value='false' />
+            <format attr='enabled' id='admin-1-boundaries-lg-parents' value='false' />
+            <format attr='enabled' id='admin1-water-lines-usa-tableau' value='false' />
+            <format attr='enabled' id='9-dash-line-casing' value='false' />
+            <format attr='enabled' id='9-dash-line' value='false' />
+          </style-rule>
+          <style-rule element='map'>
+            <format attr='washout' value='0' />
+            <format attr='map-style' value='dark' />
+          </style-rule>
+          <style-rule element='map-data-layer'>
+            <format attr='palette' value='tableau-map-blue-green-light' />
+            <format attr='geo-area-type' value='State' />
+          </style-rule>
+        </style>
+        <panes customization-axis='layer'>
+          <pane id='3' selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Automatic' />
+            <encodings>
+              <lod column='[federated.14b5g9n1vuhknz1e4txem1ik3h1q].[none:State:nk]' />
+            </encodings>
+          </pane>
+          <pane generated-title='State' id='2' selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Multipolygon' />
+            <encodings>
+              <color column='[federated.14b5g9n1vuhknz1e4txem1ik3h1q].[usr:Calculation_1319554736996196352:qk]' />
+              <text column='[federated.14b5g9n1vuhknz1e4txem1ik3h1q].[none:State:nk]' />
+              <lod column='[federated.14b5g9n1vuhknz1e4txem1ik3h1q].[none:State:nk]' />
+              <geometry column='[federated.14b5g9n1vuhknz1e4txem1ik3h1q].[Geometry (generated)]' />
+            </encodings>
+            <style>
+              <style-rule element='cell'>
+                <format attr='text-align' value='center' />
+              </style-rule>
+              <style-rule element='mark'>
+                <format attr='mark-labels-cull' value='true' />
+                <format attr='mark-color' value='#03c4a1' />
+                <format attr='mark-labels-show' value='true' />
+                <format attr='mark-transparency' value='83' />
+                <format attr='has-stroke' value='true' />
+                <format attr='stroke-color' value='#898989' />
+              </style-rule>
+            </style>
+          </pane>
+          <pane generated-title='City' id='4' selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Automatic' />
+            <mark-sizing mark-sizing-setting='marks-scaling-off' />
+            <encodings>
+              <color column='[federated.14b5g9n1vuhknz1e4txem1ik3h1q].[none:Calculation_1319554737028177925:nk]' />
+              <size column='[federated.14b5g9n1vuhknz1e4txem1ik3h1q].[usr:Calculation_1319554736996196352:qk]' />
+              <lod column='[federated.14b5g9n1vuhknz1e4txem1ik3h1q].[none:City:nk]' />
+              <lod column='[federated.14b5g9n1vuhknz1e4txem1ik3h1q].[none:State:nk]' />
+            </encodings>
+            <style>
+              <style-rule element='mark'>
+                <format attr='size' value='1.3953038454055786' />
+                <format attr='has-stroke' value='true' />
+                <format attr='stroke-color' value='#03c4a1' />
+                <format attr='mark-transparency' value='78' />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows>[federated.14b5g9n1vuhknz1e4txem1ik3h1q].[Latitude (generated)]</rows>
+        <cols>[federated.14b5g9n1vuhknz1e4txem1ik3h1q].[Longitude (generated)]</cols>
+      </table>
+      <simple-id uuid='{23B7F87F-4B7D-478A-ABFD-CCCB72F713BD}' />
+    </worksheet>
+    <worksheet name='Terminated By Year'>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='dataset' name='federated.14b5g9n1vuhknz1e4txem1ik3h1q' />
+          </datasources>
+          <datasource-dependencies datasource='federated.14b5g9n1vuhknz1e4txem1ik3h1q'>
+            <column caption='Total Terminated' datatype='integer' name='[Calculation_1319554736996380673]' role='measure' type='quantitative'>
+              <calculation class='tableau' formula='COUNT (IF NOT ISNULL([Termdate])THEN [Employee_ID] END)' />
+            </column>
+            <column caption='Employee ID' datatype='string' name='[Employee_ID]' role='dimension' type='nominal' />
+            <column datatype='date' name='[Termdate]' role='dimension' type='ordinal' />
+            <column-instance column='[Calculation_1319554736996380673]' derivation='User' name='[usr:Calculation_1319554736996380673:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[Termdate]' derivation='Year' name='[yr:Termdate:ok]' pivot='key' type='ordinal' />
+          </datasource-dependencies>
+          <filter class='categorical' column='[federated.14b5g9n1vuhknz1e4txem1ik3h1q].[yr:Termdate:ok]' kind='hide'>
+            <groupfilter function='except' user:ui-domain='relevant' user:ui-enumeration='exclusive' user:ui-manual-selection='true' user:ui-manual-selection-all-when-empty='true' user:ui-marker='enumerate'>
+              <groupfilter function='level-members' level='[yr:Termdate:ok]' />
+              <groupfilter function='member' level='[yr:Termdate:ok]' member='%null%' />
+            </groupfilter>
+          </filter>
+          <aggregation value='true' />
+        </view>
+        <style>
+          <style-rule element='axis'>
+            <encoding attr='space' class='1' field='[federated.14b5g9n1vuhknz1e4txem1ik3h1q].[usr:Calculation_1319554736996380673:qk]' field-type='quantitative' fold='true' scope='rows' synchronized='true' type='space' />
+            <format attr='display' class='0' field='[federated.14b5g9n1vuhknz1e4txem1ik3h1q].[usr:Calculation_1319554736996380673:qk]' scope='rows' value='false' />
+            <format attr='display' class='1' field='[federated.14b5g9n1vuhknz1e4txem1ik3h1q].[usr:Calculation_1319554736996380673:qk]' scope='rows' value='false' />
+          </style-rule>
+          <style-rule element='label'>
+            <format attr='display' field='[federated.14b5g9n1vuhknz1e4txem1ik3h1q].[yr:Termdate:ok]' value='false' />
+          </style-rule>
+          <style-rule element='table'>
+            <format attr='background-color' value='#1b1b1b' />
+          </style-rule>
+          <style-rule element='gridline'>
+            <format attr='stroke-size' value='0' />
+          </style-rule>
+          <style-rule element='zeroline'>
+            <format attr='stroke-size' value='0' />
+            <format attr='line-visibility' value='off' />
+          </style-rule>
+          <style-rule element='table-div'>
+            <format attr='stroke-size' scope='rows' value='0' />
+            <format attr='line-visibility' scope='rows' value='off' />
+            <format attr='stroke-size' scope='cols' value='0' />
+            <format attr='line-visibility' scope='cols' value='off' />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Automatic' />
+            <style>
+              <style-rule element='cell'>
+                <format attr='text-align' value='center' />
+              </style-rule>
+              <style-rule element='mark'>
+                <format attr='mark-labels-cull' value='true' />
+                <format attr='mark-labels-show' value='false' />
+                <format attr='mark-color' value='#c52a87' />
+              </style-rule>
+            </style>
+          </pane>
+          <pane id='1' selection-relaxation-option='selection-relaxation-allow' y-axis-name='[federated.14b5g9n1vuhknz1e4txem1ik3h1q].[usr:Calculation_1319554736996380673:qk]'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Automatic' />
+            <mark-sizing mark-sizing-setting='marks-scaling-off' />
+            <style>
+              <style-rule element='cell'>
+                <format attr='text-align' value='center' />
+              </style-rule>
+              <style-rule element='mark'>
+                <format attr='mark-labels-cull' value='true' />
+                <format attr='mark-labels-show' value='false' />
+                <format attr='size' value='0.66966849565505981' />
+                <format attr='mark-color' value='#c52a87' />
+              </style-rule>
+            </style>
+          </pane>
+          <pane id='2' selection-relaxation-option='selection-relaxation-allow' y-axis-name='[federated.14b5g9n1vuhknz1e4txem1ik3h1q].[usr:Calculation_1319554736996380673:qk]' y-index='1'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Area' />
+            <style>
+              <style-rule element='cell'>
+                <format attr='text-align' value='center' />
+              </style-rule>
+              <style-rule element='mark'>
+                <format attr='mark-labels-cull' value='true' />
+                <format attr='mark-labels-show' value='false' />
+                <format attr='mark-color' value='#c52a87' />
+                <format attr='mark-transparency' value='39' />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows>([federated.14b5g9n1vuhknz1e4txem1ik3h1q].[usr:Calculation_1319554736996380673:qk] + [federated.14b5g9n1vuhknz1e4txem1ik3h1q].[usr:Calculation_1319554736996380673:qk])</rows>
+        <cols>[federated.14b5g9n1vuhknz1e4txem1ik3h1q].[yr:Termdate:ok]</cols>
+      </table>
+      <simple-id uuid='{62E3805F-6157-42F6-9924-64FDD639A5F4}' />
+    </worksheet>
+    <worksheet name='Test'>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='dataset' name='federated.14b5g9n1vuhknz1e4txem1ik3h1q' />
+          </datasources>
+          <datasource-dependencies datasource='federated.14b5g9n1vuhknz1e4txem1ik3h1q'>
+            <column caption='Location' datatype='string' name='[Calculation_1319554737028177925]' role='dimension' type='nominal'>
+              <calculation class='tableau' formula='CASE [State]&#13;&#10;    WHEN &apos;New York&apos; THEN &apos;HQ&apos;&#13;&#10;    ELSE &apos;Branch&apos;&#13;&#10;END' />
+            </column>
+            <column datatype='string' name='[State]' role='dimension' semantic-role='[State].[Name]' type='nominal' />
+            <column-instance column='[Calculation_1319554737028177925]' derivation='None' name='[none:Calculation_1319554737028177925:nk]' pivot='key' type='nominal' />
+            <column-instance column='[State]' derivation='None' name='[none:State:nk]' pivot='key' type='nominal' />
+          </datasource-dependencies>
+          <aggregation value='true' />
+        </view>
+        <style />
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Automatic' />
+          </pane>
+        </panes>
+        <rows>([federated.14b5g9n1vuhknz1e4txem1ik3h1q].[none:State:nk] / [federated.14b5g9n1vuhknz1e4txem1ik3h1q].[none:Calculation_1319554737028177925:nk])</rows>
+        <cols />
+      </table>
+      <simple-id uuid='{1572284E-5B2B-4905-AF6D-FDD4B3B1B54A}' />
+    </worksheet>
+    <worksheet name='Tot Emp by Dep'>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='dataset' name='federated.14b5g9n1vuhknz1e4txem1ik3h1q' />
+          </datasources>
+          <datasource-dependencies datasource='federated.14b5g9n1vuhknz1e4txem1ik3h1q'>
+            <column caption='Total activate' datatype='integer' name='[Calculation_1319554736997285890]' role='measure' type='quantitative'>
+              <calculation class='tableau' formula='COUNT(IF ISNULL([Termdate])THEN [Employee_ID] END)' />
+            </column>
+            <column caption='INDEX()' datatype='integer' name='[Calculation_1319554737027526660]' role='measure' type='quantitative' user:unnamed='Tot Emp by Dep'>
+              <calculation class='tableau' formula='INDEX()'>
+                <table-calc ordering-type='Rows' />
+              </calculation>
+            </column>
+            <column datatype='string' name='[Department]' role='dimension' type='nominal' />
+            <column caption='Employee ID' datatype='string' name='[Employee_ID]' role='dimension' type='nominal' />
+            <column datatype='date' name='[Termdate]' role='dimension' type='ordinal' />
+            <column-instance column='[Department]' derivation='None' name='[none:Department:nk]' pivot='key' type='nominal' />
+            <column-instance column='[Calculation_1319554736997285890]' derivation='User' name='[usr:Calculation_1319554736997285890:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[Calculation_1319554737027526660]' derivation='User' name='[usr:Calculation_1319554737027526660:ok]' pivot='key' type='ordinal'>
+              <table-calc ordering-type='Columns' />
+            </column-instance>
+          </datasource-dependencies>
+          <shelf-sorts>
+            <shelf-sort-v2 dimension-to-sort='[federated.14b5g9n1vuhknz1e4txem1ik3h1q].[none:Department:nk]' direction='DESC' is-on-innermost-dimension='true' measure-to-sort-by='[federated.14b5g9n1vuhknz1e4txem1ik3h1q].[usr:Calculation_1319554736997285890:qk]' shelf='rows' />
+          </shelf-sorts>
+          <aggregation value='true' />
+        </view>
+        <style>
+          <style-rule element='axis'>
+            <format attr='display' class='0' field='[federated.14b5g9n1vuhknz1e4txem1ik3h1q].[usr:Calculation_1319554736997285890:qk]' scope='cols' value='false' />
+          </style-rule>
+          <style-rule element='table'>
+            <format attr='background-color' value='#1b1b1b' />
+          </style-rule>
+          <style-rule element='worksheet'>
+            <format attr='display-field-labels' scope='rows' value='false' />
+          </style-rule>
+          <style-rule element='gridline'>
+            <format attr='stroke-size' value='0' />
+          </style-rule>
+          <style-rule element='zeroline'>
+            <format attr='stroke-size' value='0' />
+            <format attr='line-visibility' value='off' />
+          </style-rule>
+          <style-rule element='table-div'>
+            <format attr='stroke-size' scope='rows' value='0' />
+            <format attr='line-visibility' scope='rows' value='off' />
+            <format attr='stroke-size' scope='cols' value='0' />
+            <format attr='line-visibility' scope='cols' value='off' />
+          </style-rule>
+        </style>
+        <panes>
+          <pane id='2' selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Bar' />
+            <style>
+              <style-rule element='cell'>
+                <format attr='text-align' value='center' />
+              </style-rule>
+              <style-rule element='mark'>
+                <format attr='mark-labels-cull' value='true' />
+                <format attr='mark-labels-show' value='false' />
+                <format attr='mark-color' value='#03c4a1' />
+                <format attr='mark-transparency' value='255' />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows>([federated.14b5g9n1vuhknz1e4txem1ik3h1q].[usr:Calculation_1319554737027526660:ok] / [federated.14b5g9n1vuhknz1e4txem1ik3h1q].[none:Department:nk])</rows>
+        <cols>[federated.14b5g9n1vuhknz1e4txem1ik3h1q].[usr:Calculation_1319554736997285890:qk]</cols>
+      </table>
+      <simple-id uuid='{B6F5DE96-F2EE-4CC2-B938-C2F25BBA0CE8}' />
+    </worksheet>
+  </worksheets>
+  <windows source-height='37'>
+    <window class='worksheet' name='Test'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='title' />
+          </strip>
+        </edge>
+      </cards>
+      <simple-id uuid='{31338182-9C8C-4EA4-AA34-BB7AEA17CA6E}' />
+    </window>
+    <window class='worksheet' name='BAN Hired'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+        </edge>
+      </cards>
+      <viewpoint>
+        <zoom type='entire-view' />
+      </viewpoint>
+      <simple-id uuid='{E94B1DB0-15EC-4372-8452-13589E2B035B}' />
+    </window>
+    <window class='worksheet' name='BAN Active'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+        </edge>
+      </cards>
+      <viewpoint>
+        <zoom type='entire-view' />
+      </viewpoint>
+      <simple-id uuid='{88FE0F16-01AE-4FA2-A8E4-6FA6C6097CD5}' />
+    </window>
+    <window class='worksheet' name='BAN Terminate'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+        </edge>
+      </cards>
+      <viewpoint>
+        <zoom type='entire-view' />
+      </viewpoint>
+      <simple-id uuid='{1F90AAB9-2D2B-4569-AAA6-C00D91FF606C}' />
+    </window>
+    <window class='worksheet' name='Hired by Year'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+        </edge>
+      </cards>
+      <viewpoint>
+        <zoom type='entire-view' />
+      </viewpoint>
+      <simple-id uuid='{C6C05F45-F7CB-45B0-889A-AFBC0C717ADD}' />
+    </window>
+    <window class='worksheet' name='Terminated By Year'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+        </edge>
+      </cards>
+      <viewpoint>
+        <zoom type='entire-view' />
+      </viewpoint>
+      <simple-id uuid='{F595D33D-82EC-455A-BC76-037FF0EB8C8B}' />
+    </window>
+    <window class='worksheet' name='Tot Emp by Dep'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+        </edge>
+      </cards>
+      <viewpoint>
+        <zoom type='entire-view' />
+      </viewpoint>
+      <simple-id uuid='{418C660C-F78F-438A-AC18-A4F9ED65CCF0}' />
+    </window>
+    <window class='worksheet' name='Location'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+        </edge>
+      </cards>
+      <viewpoint>
+        <zoom type='entire-view' />
+      </viewpoint>
+      <simple-id uuid='{7C0744E8-58A8-495A-AED1-A88919C2B45A}' />
+    </window>
+    <window class='worksheet' name='Map state'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+        </edge>
+      </cards>
+      <viewpoint>
+        <zoom type='entire-view' />
+      </viewpoint>
+      <simple-id uuid='{2B35E874-3E97-41F5-AA39-B0D2454E1962}' />
+    </window>
+    <window class='worksheet' maximized='true' name='Gender'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+        </edge>
+        <edge name='right'>
+          <strip size='0'>
+            <card pane-specification-id='3' param='[federated.14b5g9n1vuhknz1e4txem1ik3h1q].[none:Gender:nk]' type='color' />
+          </strip>
+        </edge>
+      </cards>
+      <viewpoint>
+        <zoom type='entire-view' />
+      </viewpoint>
+      <simple-id uuid='{AE3AA359-66ED-415C-B22F-E1A368BF6BDB}' />
+    </window>
+  </windows>
+</workbook>
